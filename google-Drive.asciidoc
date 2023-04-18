@@ -5,18 +5,18 @@ source .venv/bin/activate
 pip install django
 
 # 프로젝트 생성 
-django-admin startproject GoogleDriveClone
+django-admin startproject GoogleDriveClone     
 cd GoogleDriveClone     
 
-python manage.py startapp accounts
+python manage.py startapp accounts     
 
 # Setting
-- setting.py
+- setting.py     
 'accounts.apps.AccountsConfig'
 
-- urls.py
-from django.contrib import admin
-from django.urls import path, include
+- urls.py     
+from django.contrib import admin     
+from django.urls import path, include     
 
 urlpatterns = [
     path('admin/', admin.site.urls),
